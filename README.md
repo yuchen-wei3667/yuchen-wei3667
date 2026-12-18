@@ -1,6 +1,6 @@
 # Hi, I'm Yuchen Wei 👋
 
-I build weather software, mostly around **EdgeWARN**, a platform for storm-cell analysis and NEXRAD radar products.
+I build weather software, mostly around **EdgeWARN**, a platform for storm-cell analysis and NEXRAD radar products. Incoming at **Cornell CALS** (Atmospheric Science).
 
 ## What I do
 
@@ -10,7 +10,7 @@ I work across the EdgeWARN stack: Python processing services, a Node.js API, Typ
 | --- | --- |
 | [EdgeWARN-Core](https://github.com/ewsofficial/EdgeWARN-Core) | Storm-cell analysis and NEXRAD radar processing, served through a Node.js API |
 | [edgewarn-web-utils](https://github.com/yuchen-wei3667/edgewarn-web-utils) | TypeScript package for weather data decoding, geometry, meteorology, and API clients |
-| [EdgeWARN-Extension](https://github.com/yuchen-wei3667/EdgeWARN-Extension) | Chrome extension for real-time severe weather notifications |
+| [EdgeWARN-Website](https://github.com/yuchen-wei3667/EdgeWARN-Website) | EdgeWARN's map-based frontend for meteorological analysis |
 | [pysteps-edgewarn](https://github.com/yuchen-wei3667/pysteps-edgewarn) | pySTEPS radar nowcasting as an EdgeWARN module |
 
 ## Research
@@ -19,9 +19,9 @@ I work across the EdgeWARN stack: Python processing services, a Node.js API, Typ
 
 ## What I'm interested in
 
-- Machine learning projects of any kind
-- Software projects of any kind
-- Engineering
+- Software Engineering
+- Atmospheric Science
+- Computer Science
 
 ## Tools I use
 
